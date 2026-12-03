@@ -13,7 +13,7 @@ AI tools were used to prepare the slides and speaker notes. The code examples ar
 
 ## Links
 
-- GitHub repository: https://github.com/ayberfin71581/presentation-micronaut
+- GitHub repository: https://github.com/zeynep74037/presentation-micronaut
 - YouTube recording: ADD_YOUTUBE_LINK
 - PowerPoint: [presentation.pptx](presentation.pptx)
 
