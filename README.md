@@ -1,5 +1,7 @@
 # Micronaut: Building a Java REST Application (A13)
 
+Team Project – IT, Vistula University. Basic track (theoretical presentation).
+
 ## Links
 
 | Material | Link |
@@ -8,10 +10,6 @@
 | YouTube recording | https://youtu.be/A2m19HTnpho |
 | PowerPoint presentation (.pptx) | https://github.com/zeynep74037/presentation-micronaut/blob/main/presentation.pptx |
 
-Narration: the video uses AI-generated voices (text-to-speech), based on the speaker notes in the presentation.
-
-Team Project – IT, Vistula University. Basic track (theoretical presentation).
-
 ## Authors and contributions
 
 | Student ID | Name | GitHub | Contribution |
@@ -19,13 +17,7 @@ Team Project – IT, Vistula University. Basic track (theoretical presentation).
 | 71581 | Ayşe Berfin Erdem | [ayberfin71581](https://github.com/ayberfin71581) | Slides 1–15: introduction, HTTP and REST, architecture, dependency injection, project setup, configuration, controllers, DTOs |
 | 74037 | Zeynep Özkara | [zeynep74037](https://github.com/zeynep74037) | Slides 16–29: request flow, validation, errors, security, databases, HTTP client, testing, deployment, comparison, summary |
 
-AI tools were used to prepare the slides and speaker notes. The code examples are illustrative and were not run as an application.
-
-## Links
-
-- GitHub repository: https://github.com/zeynep74037/presentation-micronaut
-- YouTube recording: ADD_YOUTUBE_LINK
-- PowerPoint: [presentation.pptx](presentation.pptx)
+AI tools were used to prepare the slides, speaker notes and narration. The video uses AI-generated voices (text-to-speech), based on the speaker notes in the presentation. The code examples are illustrative and were not run as an application.
 
 ## Learning objectives
 
@@ -54,4 +46,3 @@ AI tools were used to prepare the slides and speaker notes. The code examples ar
 - Micronaut Guides: https://guides.micronaut.io/
 - Micronaut Data: https://micronaut-projects.github.io/micronaut-data/latest/guide/
 - Micronaut 5.0.0 release: https://micronaut.io/2026/05/20/micronaut-framework-5-0-0-released/
-- Java 25 baseline: https://micronaut.io/2026/04/27/micronaut-framework-5-0-with-java-25-baseline/
