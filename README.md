@@ -1,5 +1,15 @@
 # Micronaut: Building a Java REST Application (A13)
 
+## Links
+
+| Material | Link |
+|---|---|
+| GitHub repository | https://github.com/zeynep74037/presentation-micronaut |
+| YouTube recording | https://youtu.be/A2m19HTnpho |
+| PowerPoint presentation (.pptx) | https://github.com/zeynep74037/presentation-micronaut/blob/main/presentation.pptx |
+
+Narration: the video uses AI-generated voices (text-to-speech), based on the speaker notes in the presentation.
+
 Team Project – IT, Vistula University. Basic track (theoretical presentation).
 
 ## Authors and contributions
